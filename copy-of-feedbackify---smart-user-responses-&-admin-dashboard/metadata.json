@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FeedBackify - Smart User Responses & Admin Dashboard",
+  "description": "A comprehensive platform featuring a customer-facing landing page with a feedback system and a powerful AI-driven admin dashboard to analyze responses.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
